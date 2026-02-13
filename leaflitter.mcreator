@@ -180,10 +180,12 @@
     "modid": "leaflitter",
     "modName": "Leaf Litter",
     "version": "1.0.0",
-    "description": "This mods ports leaf litter back to 1.21.1 - the generation",
+    "description": "This mods ports leaf litter back to older versions",
     "author": "okil6",
-    "license": "Not specified",
+    "websiteURL": "https://mcreator.net",
+    "license": "All Rights Reserved",
     "serverSideOnly": false,
+    "modPicture": "leaf_litter",
     "requiredMods": [],
     "dependencies": [],
     "dependants": [],
@@ -191,7 +193,7 @@
       "jei"
     ],
     "currentGenerator": "neoforge-1.21.1",
-    "credits": "Made by okil6",
+    "credits": "Minecraft, okil6",
     "modElementsPackage": "update.okil.leaflitter"
   },
   "mcreatorVersion": 202500345720
