@@ -1,0 +1,29 @@
+{
+  "leaf_litter_break": {
+    "subtitle": "subtitles.leaf_litter_break",
+    "sounds": [
+      {
+        "name": "leaflitter:leaflitter_break1",
+        "stream": false
+      }
+    ]
+  },
+  "leaf_litter_place": {
+    "subtitle": "subtitles.leaf_litter_place",
+    "sounds": [
+      {
+        "name": "leaflitter:leaflitter_place1",
+        "stream": false
+      }
+    ]
+  },
+  "leaf_litter_step": {
+    "subtitle": "subtitles.leaf_litter_step",
+    "sounds": [
+      {
+        "name": "leaflitter:leaflitter_step1",
+        "stream": false
+      }
+    ]
+  }
+}

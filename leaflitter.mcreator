@@ -1,0 +1,198 @@
+{
+  "mod_elements": [
+    {
+      "name": "Leaflitter",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "leaflitter",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/leaflitter/loot_table/blocks/leaflitter.json",
+          "src/main/resources/assets/leaflitter/blockstates/leaflitter.json",
+          "src/main/java/update/okil/leaflitter/block/LeaflitterBlock.java",
+          "src/main/resources/assets/leaflitter/models/item/leaflitter.json",
+          "src/main/java/update/okil/leaflitter/block/entity/LeaflitterBlockEntity.java",
+          "src/main/resources/assets/leaflitter/models/block/leaflitter.json"
+        ]
+      },
+      "path": "~/Leaflitter"
+    },
+    {
+      "name": "LeaflitterStates",
+      "type": "blockstates",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "leaflitter_states",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/leaflitter/models/block/leaflitter_states_blockstate_2.json",
+          "src/main/resources/assets/leaflitter/models/block/leaflitter_states_blockstate_0.json",
+          "src/main/resources/assets/leaflitter/models/block/leaflitter_states_blockstate_1.json"
+        ]
+      },
+      "path": "~/Leaflitter"
+    },
+    {
+      "name": "LeafLitterInfo",
+      "type": "information",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "leaf_litter_info",
+      "metadata": {
+        "files": []
+      },
+      "path": "~/Leaflitter"
+    },
+    {
+      "name": "Leaflitteradd",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "leaflitteradd",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/update/okil/leaflitter/procedures/LeaflitteraddProcedure.java"
+        ]
+      },
+      "path": "~/Leaflitter"
+    },
+    {
+      "name": "LeafLitterRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "leaf_litter_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/leaflitter/advancement/recipes/leaf_litter_recipe.json",
+          "src/main/resources/data/leaflitter/recipe/leaf_litter_recipe.json"
+        ]
+      },
+      "path": "~/Leaflitter"
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [
+    {
+      "name": "leaf_litter_break",
+      "files": [
+        "leaflitter_break1"
+      ],
+      "category": "neutral",
+      "subtitle": "block.leaf_litter.break"
+    },
+    {
+      "name": "leaf_litter_place",
+      "files": [
+        "leaflitter_place1"
+      ],
+      "category": "neutral",
+      "subtitle": "block.leaf_litter.place"
+    },
+    {
+      "name": "leaf_litter_step",
+      "files": [
+        "leaflitter_step1"
+      ],
+      "category": "neutral",
+      "subtitle": "block.leaf_litter.step"
+    }
+  ],
+  "tag_elements": {
+    "BLOCKS:minecraft:mineable/shovel": [
+      "~CUSTOM:Leaflitter"
+    ],
+    "BLOCKS:minecraft:replaceable": [
+      "~CUSTOM:Leaflitter"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "block.springtolifeontrickytrails.leaflitter": "Leaflitter",
+      "jei.springtolifeontrickytrails.leaf_litter_info": "Due to some limatations we cant move the leaf litter to the correct spot",
+      "block.leaflitter.leaflitter": "Leaf Litter",
+      "jei.leaflitter.leaf_litter_info": "Due to some limatations we cant move the leaf litter to the correct spot\nDue to some limatations we cant add it to drop more leaf liter when more is added",
+      "subtitles.leaflitter": "leaflitter",
+      "subtitles.leaf_litter_break": "block.leaf_litter.break",
+      "subtitles.leaf_litter_place": "block.leaf_litter.place",
+      "subtitles.leaf_litter_step": "block.leaf_litter.step"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/update/okil/leaflitter/init/LeaflitterModInformation.java",
+      "src/main/java/update/okil/leaflitter/init/LeaflitterModBlocks.java",
+      "src/main/java/update/okil/leaflitter/init/LeaflitterModBlockEntities.java",
+      "src/main/java/update/okil/leaflitter/init/LeaflitterModItems.java",
+      "src/main/java/update/okil/leaflitter/mixin/LivingEntityRendererMixin.java",
+      "src/main/java/update/okil/leaflitter/network/PlayPlayerAnimationMessage.java",
+      "src/main/java/update/okil/leaflitter/init/LeaflitterModSounds.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/update/okil/leaflitter/mixin/LevelRendererMixin.java",
+      "src/main/java/update/okil/leaflitter/mixin/ItemInHandLayerMixin.java",
+      "src/main/java/update/okil/leaflitter/mixin/PlayerAnimationRendererMixin.java",
+      "src/main/java/update/okil/leaflitter/LeaflitterModPlayerAnimationAPI.java",
+      "src/main/resources/leaflitter.mixins.json",
+      "src/main/resources/assets/leaflitter/sounds.json",
+      "src/main/java/update/okil/leaflitter/init/LeaflitterModTabs.java",
+      "src/main/java/update/okil/leaflitter/LeaflitterMod.java",
+      "src/main/java/update/okil/leaflitter/mixin/PlayerAnimationMixin.java",
+      "src/main/java/update/okil/leaflitter/mixin/ItemInHandRendererMixin.java",
+      "src/main/java/update/okil/leaflitter/mixin/EntityRenderDispatcherMixin.java",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/java/update/okil/leaflitter/mixin/CameraAccessor.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": [
+      {
+        "name": "Leaflitter",
+        "children": []
+      }
+    ]
+  },
+  "workspaceSettings": {
+    "modid": "leaflitter",
+    "modName": "Leaf Litter",
+    "version": "1.0.0",
+    "description": "This mods ports leaf litter back to 1.21.1 - the generation",
+    "author": "okil6",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [
+      "jei"
+    ],
+    "currentGenerator": "neoforge-1.21.1",
+    "credits": "Made by okil6",
+    "modElementsPackage": "update.okil.leaflitter"
+  },
+  "mcreatorVersion": 202500345720
+}

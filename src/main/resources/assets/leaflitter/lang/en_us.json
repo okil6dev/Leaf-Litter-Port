@@ -1,0 +1,10 @@
+{
+  "block.springtolifeontrickytrails.leaflitter": "Leaflitter",
+  "jei.springtolifeontrickytrails.leaf_litter_info": "Due to some limatations we cant move the leaf litter to the correct spot",
+  "block.leaflitter.leaflitter": "Leaf Litter",
+  "jei.leaflitter.leaf_litter_info": "Due to some limatations we cant move the leaf litter to the correct spot\nDue to some limatations we cant add it to drop more leaf liter when more is added",
+  "subtitles.leaflitter": "leaflitter",
+  "subtitles.leaf_litter_break": "block.leaf_litter.break",
+  "subtitles.leaf_litter_place": "block.leaf_litter.place",
+  "subtitles.leaf_litter_step": "block.leaf_litter.step"
+}

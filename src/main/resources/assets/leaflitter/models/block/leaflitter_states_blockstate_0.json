@@ -1,0 +1,9 @@
+{
+  "parent": "leaflitter:custom/template_leaf_litter_2",
+  "textures": {
+    "all": "leaflitter:block/leaf_litter",
+    "particle": "leaflitter:block/leaf_litter",
+    "texture": "leaflitter:block/leaf_litter"
+  },
+  "render_type": "cutout"
+}

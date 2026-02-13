@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "leaflitter:item/leaf_litter"
+  },
+  "render_type": "translucent"
+}

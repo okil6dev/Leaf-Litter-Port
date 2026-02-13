@@ -1,0 +1,16 @@
+{
+  "_fv": 79,
+  "_type": "information",
+  "definition": {
+    "type": "Item",
+    "items": [
+      {
+        "value": "CUSTOM:Leaflitter"
+      }
+    ],
+    "info": [
+      "Due to some limatations we cant move the leaf litter to the correct spot",
+      "Due to some limatations we cant add it to drop more leaf liter when more is added"
+    ]
+  }
+}
